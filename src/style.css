@@ -4,11 +4,11 @@
 }
 
 :root {
-  --bg: #0f1511;
-  --surface: #005235;
-  --text: #90d5af;
-  --accent: #90d5af;
-  --accent-text: #003823;
+  --bg: #151218;
+  --surface: #211e24;
+  --text: #d8bafa;
+  --accent: #d8bafa;
+  --accent-text: #3c245a;
 
   --radius: 28px;
 }
