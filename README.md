@@ -1,7 +1,6 @@
 # website
 
 This is my personal website, made with Vite.
-To serve it properly, you must have Caddy set up with Templates support.
 
 - [Clearnet](https://www.cylenia.dev)
 - [I2P (reg)](http://cylenia.i2p)
