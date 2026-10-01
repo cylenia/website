@@ -67,6 +67,16 @@
           of apps, starting in 2027. This is a travesty for user
           privacy and freedom. Please check out <a href="https://keepandroidopen.org">the website.</a>
         </p>
+
+        <p>
+          {{if hasSuffix .Req.Host ".i2p"}}
+            It is likely you are accessing the website over I2P. Very cool.
+          {{else if hasSuffix .Req.Host ".onion"}}
+            It is likely you are accessing the website over Tor. Cool.
+          {{else}}
+            It is likely you are accessing the website over the Clearnet.
+          {{end}}
+        </p>
       </div>
     </section>
 
