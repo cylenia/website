@@ -62,7 +62,7 @@ p a:active {
   flex-shrink: 0;
 }
 
-.profile-content h1 {
+.content h1 {
   margin-top: 0;
   margin-bottom: 1rem;
 
@@ -70,7 +70,7 @@ p a:active {
   line-height: 1;
 }
 
-.profile-content p {
+.content p {
   margin: 0 0 1rem;
 }
 
