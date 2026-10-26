@@ -1,5 +1,5 @@
 {
-  "name": "bio",
+  "name": "website",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,11 +9,6 @@
     "preview": "npx vite preview"
   },
   "devDependencies": {
-    "autoprefixer": "^10.4.27",
-    "postcss": "^8.5.8",
-    "vite": "^8.0.0-beta.13"
-  },
-  "overrides": {
     "vite": "^8.0.0-beta.13"
   }
 }
