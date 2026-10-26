@@ -48,21 +48,7 @@ p a:active {
   margin-bottom: 1rem;
 }
 
-.profile {
-  display: flex;
-  gap: 1.25rem;
-  align-items: flex-start;
-}
-
-.profile-image {
-  width: 180px;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 25%;
-  flex-shrink: 0;
-}
-
-.content h1 {
+.content h2 {
   margin-top: 0;
   margin-bottom: 1rem;
 
@@ -112,16 +98,6 @@ p a:active {
 }
 
 @media (max-width: 600px) {
-  .profile {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-  }
-
-  .profile-image {
-    width: 120px;
-  }
-
   .links a {
     width: 100%;
   }
