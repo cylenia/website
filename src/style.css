@@ -1,5 +1,5 @@
 @font-face {
-  font-family: Inter;
+  font-family: "Inter";
   src: url("/inter.ttf");
 }
 
@@ -29,11 +29,8 @@ body {
   line-height: 1.6;
 }
 
-p a,
-p a:visited,
-p a:hover,
-p a:active {
-  color: var(--text);
+p a {
+  color: inherit;
 }
 
 .page {
@@ -63,9 +60,8 @@ p a:active {
 }
 
 .links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
   gap: 1rem;
 }
 
@@ -73,7 +69,7 @@ p a:active {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
+  
   min-height: 40px;
   padding: 0 24px;
 
@@ -97,8 +93,13 @@ p a:active {
   outline-offset: 2px;
 }
 
+.link-span-1 { grid-column: span 2; }
+.link-span-2 { grid-column: span 3; }
+.link-span-3 { grid-column: span 6; }
+
 @media (max-width: 600px) {
-  .links a {
-    width: 100%;
-  }
+  /* hacky way to make every column take the full row on mobile */
+  .link-span-1 { grid-column: span 6; }
+  .link-span-2 { grid-column: span 6; }
+  .link-span-3 { grid-column: span 6; }
 }
