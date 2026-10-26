@@ -75,6 +75,7 @@ p a:active {
   justify-content: center;
 
   min-height: 40px;
+  width: 50%;
   padding: 0 24px;
 
   border-radius: 999px;
@@ -97,8 +98,8 @@ p a:active {
   outline-offset: 2px;
 }
 
-/* @media (max-width: 600px) { */
+@media (max-width: 600px) {
   .links a {
     width: 100%;
   }
-/* } */
+}
