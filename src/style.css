@@ -85,13 +85,11 @@ p a:active {
   text-decoration: none;
 
   transition:
-    transform 0.15s ease,
     opacity 0.15s ease;
 }
 
 .links a:hover {
-  transform: translateY(-2px);
-  opacity: 0.95;
+  opacity: 0.8;
 }
 
 .links a:focus-visible {
@@ -99,8 +97,8 @@ p a:active {
   outline-offset: 2px;
 }
 
-@media (max-width: 600px) {
+/* @media (max-width: 600px) { */
   .links a {
     width: 100%;
   }
-}
+/* } */
