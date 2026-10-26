@@ -42,6 +42,7 @@ p a:active {
 }
 
 .card {
+  text-align: center;
   background: var(--surface);
   border-radius: var(--radius);
   padding: 28px;
